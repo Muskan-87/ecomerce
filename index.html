@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>MyShop</h2>
+  <input type="text" id="search" placeholder="Search products..."
+    oninput="renderProducts()">
+  <span>Cart 🛒 (<span id="cartCount">0</span>)</span>
+</nav>
+
+<!-- FILTER -->
+<div class="filter">
+  <select id="category" onchange="renderProducts()">
+    <option value="All">All</option>
+    <option value="Electronics">Electronics</option>
+    <option value="Fashion">Fashion</option>
+    <option value="Shoes">Shoes</option>
+  </select>
+</div>
+
+<!-- PRODUCT LIST -->
+<h3>Products</h3>
+<div id="products" class="grid"></div>
+
+<!-- CART -->
+<h3>Shopping Cart</h3>
+<div id="cart"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
